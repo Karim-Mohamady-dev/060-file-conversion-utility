@@ -1,1 +1,261 @@
-{"brand":"ConvertKit","caseKebab":"kebab-case","caseLower":"lowercase","caseSentence":"Sentence case","caseSnake":"snake_case","caseTitle":"Title Case","caseUpper":"UPPERCASE","chooseFile":"Choose an image file","clear":"Clear","clearHistory":"Clear history","close":"Close","convert":"Convert","copied":"Result copied to the clipboard.","copy":"Copy result","copyFailed":"Copy did not work in this browser. Select the text and copy it by hand.","csvError":"CSV could not be read. Check that rows use the same columns.","decode":"Decode","download":"Download result","downloadImage":"Download image","emptyHistory":"No conversions yet","emptyHistoryBody":"Convert something and it is saved here.","encode":"Encode","errorEmpty":"Paste or type some input first.","errorInvalid":"The input is not valid for this conversion.","footerNote":"ConvertKit is a demo. Conversions run in this browser and history stays here.","format":"Format","heroCta":"Start converting","heroSub":"Change text case, encode Base64, format or minify JSON, turn CSV into JSON, or change an image format, all in the browser.","heroTitle":"Change a file format without uploading it","historyTitle":"History","imageNote":"The image is converted with the browser canvas. Transparency is lost when converting to JPEG.","imageQuality":"Quality","inputLabel":"Input","jsonError":"The text is not valid JSON. Fix the error and try again.","langSwitch":"العربية","minify":"Minify","outputLabel":"Result","privacy":"Privacy","privacyBody":"Demo privacy note: ConvertKit runs every conversion in this browser. Files and text are never uploaded to a server.","removeImage":"Remove image","sampleCsv":"Load sample CSV","sampleJson":"Load sample JSON","sampleText":"Load sample text","tagline":"A conversion should finish where your files already are, on your own device.","terms":"Terms","termsBody":"Demo terms: this is a demonstration build. Conversions run locally and are for personal use.","toolBase64":"Base64","toolCase":"Text case","toolCsv":"CSV to JSON","toolImage":"Image format","toolJson":"JSON tools","unsupportedNote":"These conversions need a server or a paid library, so they are not available in this demo.","unsupportedTitle":"Not supported in this demo"}
+{
+  "nav": {
+    "product": "Product",
+    "features": "Formats",
+    "how": "How it works",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "cta": "Convert a file",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "240 formats",
+    "title": "Convert the file without uploading it",
+    "subtitle": "Images convert inside the browser tab, so nothing is sent anywhere. Audio, video and documents run on our side and are deleted the moment the download starts.",
+    "proof": "In-browser image conversion · 240 formats · Batch of 50",
+    "trust": "4.1 million files converted, none stored",
+    "photoAlt": "A laptop on a desk",
+    "caption": "The file stays on your machine"
+  },
+  "panel": {
+    "label": "Queue",
+    "note": "Images never leave the tab. Everything else is deleted after the download.",
+    "items": [
+      {
+        "name": "IMG_2041.HEIC → JPG",
+        "meta": "3.2 MB · done in the browser",
+        "value": "done"
+      },
+      {
+        "name": "interview.m4a → MP3",
+        "meta": "48 MB · 14 seconds",
+        "value": "done"
+      },
+      {
+        "name": "brand.mov → MP4 1080p",
+        "meta": "310 MB · 41%",
+        "value": "41%"
+      },
+      {
+        "name": "invoice.pdf → DOCX",
+        "meta": "queued · position 3",
+        "value": "3"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "240",
+        "label": "formats in and out"
+      },
+      {
+        "value": "50",
+        "label": "files in one batch"
+      },
+      {
+        "value": "0",
+        "label": "images uploaded"
+      },
+      {
+        "value": "1 hour",
+        "label": "before anything is deleted"
+      }
+    ],
+    "note": "An image conversion costs us nothing because it happens on your processor, so that part is free and unlimited."
+  },
+  "problem": {
+    "eyebrow": "Why Swapfile",
+    "title": "Most converters upload your file first",
+    "text": "A signed contract, a medical scan, an unreleased mix: all of it sitting on someone else's server while it converts.",
+    "items": [
+      {
+        "title": "Images stay local",
+        "text": "HEIC, PNG, WebP, AVIF and JPG convert in the tab with nothing sent out."
+      },
+      {
+        "title": "Deleted on download",
+        "text": "Anything that needs our servers is removed as the download starts, and always within the hour."
+      },
+      {
+        "title": "Batch, not one at a time",
+        "text": "Drop 50 files, pick the output format once, and take the zip."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Formats",
+    "title": "What it converts",
+    "items": [
+      {
+        "title": "Images",
+        "text": "HEIC, JPG, PNG, WebP, AVIF, TIFF, GIF, BMP, SVG to raster."
+      },
+      {
+        "title": "Audio",
+        "text": "MP3, WAV, M4A, FLAC, OGG, AAC, with bitrate and channel choice."
+      },
+      {
+        "title": "Video",
+        "text": "MP4, MOV, MKV, WebM, AVI, with 720p, 1080p or 4K output."
+      },
+      {
+        "title": "Documents",
+        "text": "PDF, DOCX, ODT, TXT, Markdown, and PDF page ranges."
+      },
+      {
+        "title": "Spreadsheets",
+        "text": "XLSX, CSV, ODS, TSV, with the sheet picked by name."
+      },
+      {
+        "title": "Archives",
+        "text": "ZIP, TAR, 7Z extraction and packing, with password support."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "How it works",
+    "title": "Three steps",
+    "items": [
+      {
+        "title": "Drop the files",
+        "text": "As many as 50 at once. It reads the format and suggests an output."
+      },
+      {
+        "title": "Pick the output",
+        "text": "Quality, size and bitrate where they matter."
+      },
+      {
+        "title": "Take the files",
+        "text": "One by one or as a zip. Nothing is kept after that."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Users",
+    "title": "Why they stay",
+    "items": [
+      {
+        "quote": "I convert client photos in the browser and never upload a single one. That sentence alone closed the deal with our legal team.",
+        "name": "Nour Hassan",
+        "role": "Photographer",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "Two hundred lecture recordings, one batch, one afternoon. The bitrate choice meant the files fit on the drive.",
+        "name": "Tarek Amin",
+        "role": "Course producer",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Per month",
+    "subtitle": "Image conversion is free forever. Servers cost money, so the rest is paid.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "yearlyNote": "two months free",
+    "note": "Prices in EGP. Cancel any time.",
+    "popular": "Most people",
+    "tiers": [
+      {
+        "name": "Free",
+        "desc": "Images, always",
+        "priceMonthly": "EGP 0",
+        "priceYearly": "EGP 0",
+        "period": "forever",
+        "features": [
+          "Unlimited image conversion",
+          "Batch of 5",
+          "No upload"
+        ],
+        "cta": "Convert a file"
+      },
+      {
+        "name": "Pro",
+        "desc": "Audio, video, docs",
+        "priceMonthly": "EGP 210",
+        "priceYearly": "EGP 2,100",
+        "period": "per month",
+        "features": [
+          "All 240 formats",
+          "Batch of 50",
+          "4K video",
+          "No queue"
+        ],
+        "cta": "Convert a file"
+      },
+      {
+        "name": "Team",
+        "desc": "For studios",
+        "priceMonthly": "EGP 640",
+        "priceYearly": "EGP 6,400",
+        "period": "per month",
+        "features": [
+          "5 seats",
+          "Batch of 200",
+          "API access",
+          "Named support"
+        ],
+        "cta": "Talk to us"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before you drop a file",
+    "items": [
+      {
+        "q": "Do you keep my files?",
+        "a": "No. Images never leave your browser. Everything else is deleted as the download starts, and always within an hour."
+      },
+      {
+        "q": "How large can a video be?",
+        "a": "2 GB per file on Pro. Larger files convert in parts, or ask us for the desktop build."
+      },
+      {
+        "q": "Does quality drop?",
+        "a": "Only if you lower the quality setting. Same-format copies are lossless; format changes use the best setting by default."
+      }
+    ]
+  },
+  "final": {
+    "title": "Convert a file",
+    "text": "Drop it, pick the format, take it back. Nothing leaves the machine unless it has to.",
+    "cta": "Convert a file",
+    "note": "Free for images · No upload · Deleted after download",
+    "photoAlt": "A video editing desk"
+  },
+  "form": {
+    "label": "Email",
+    "placeholder": "you@studio.com",
+    "button": "Convert a file",
+    "errorRequired": "Enter your email to start converting.",
+    "errorEmail": "That address does not look right. Check it and try again.",
+    "success": "Thanks. Your account link is on its way.",
+    "privacyNote": "We use your email for the account link only."
+  },
+  "footer": {
+    "tagline": "A file converter that keeps images in the browser and deletes everything else the moment the download starts.",
+    "product": "Product",
+    "company": "Company",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo product notice. Swapfile stores no converted files.",
+    "termsText": "This is a demo product notice. Paid plans are monthly or yearly and cancellable any time."
+  },
+  "cookie": {
+    "text": "We use cookies to remember your language and settings.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Demo product",
+    "backTop": "Back to top"
+  }
+}
